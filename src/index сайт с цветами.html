@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOOMÉ — цветы и оформление</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styleссайт с цветами.css">
+    <link href="регистрация.html">
+</head>
+
+<body>
+
+    <header class="header" id="home">
+        <a class="logo" href="#home">BLOOMÉ</a>
+
+        <nav class="menu">
+            <a href="#home">Главная</a>
+            <a href="#services">Оформление</a>
+            <a href="портфольо.html">Портфолио</a>
+            <a href="#contacts">О нас</a>
+            <a href="регистрация.html">Регистрация</a>
+            <button onclick="startQuiz()">Choose your bouquet</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Первый экран -->
+        <section class="hero">
+            <div class="hero-photo"></div>
+
+            <div class="hero-text">
+                <h1>BLOOMÉ</h1>
+                <p class="slogan">Цветы, которые создают атмосферу</p>
+            </div>
+        </section>
+
+        <!-- Три направления -->
+        <section class="services" id="services">
+
+            <div class="service">
+                <div class="photo service-photo photo-one"></div>
+                <h2>Букеты</h2>
+                <p>Цветы для тёплых слов и особенных моментов.</p>
+            </div>
+
+            <div class="service">
+                <div class="photo service-photo photo-two"></div>
+                <h2>Композиции</h2>
+                <p>Авторские решения с вниманием к деталям.</p>
+            </div>
+
+            <div class="service">
+                <div class="photo service-photo photo-three"></div>
+                <h2>Оформление</h2>
+                <p>Цветочный декор для праздников и мероприятий.</p>
+            </div>
+
+        </section>
+
+        <div class="line"></div>
+
+        <!-- Услуги -->
+        <section class="about">
+
+            <div class="about-text">
+                <h2>Цветочные композиции и оформление мероприятий</h2>
+
+                <div class="about-item">
+                    <h3>Авторские букеты</h3>
+                    <p>Нежные и выразительные букеты для любого повода. Подберём цветы, которые подойдут именно вам.</p>
+                </div>
+
+                <div class="about-item">
+                    <h3>Оформление событий</h3>
+                    <p>Свадьбы, дни рождения и другие праздники. Создаём атмосферу, в которой важна каждая деталь.</p>
+                </div>
+            </div>
+
+            <div class="about-photo-wrapper">
+                <div class="photo about-photo"></div>
+                <img src="image-Photoroom (12) 1.png" alt="звёзды" class="stars-overlay">
+            </div>
+
+        </section>
+
+        <div class="line"></div>
+
+        <!-- Портфолио -->
+        <section class="portfolio" id="portfolio">
+
+            <div class="portfolio-top">
+
+                <div class="collage-wrapper">
+                    <div class="photo portfolio-photo photo-large"></div>
+                    <img src="image-Photoroom (10) 2.png" alt="" class="flowers-corner corner-tl">
+                </div>
+
+                <div class="portfolio-quote">
+                    <span class="star">✦</span>
+                    <p>Больше, чем просто декор.<br>Мы создаём воспоминания.</p>
+                </div>
+
+            </div>
+
+            <div class="portfolio-bottom">
+
+                <p class="portfolio-description">Мы создаём композиции, в которых красота цветов сочетается с настроением события. От первых идей до финальных деталей продумываем оформление, чтобы каждый момент запомнился.</p>
+
+                <div class="collage-wrapper">
+                    <div class="photo portfolio-photo photo-small"></div>
+                    <img src="image-Photoroom (10) 1.png" alt="" class="flowers-corner corner-br">
+                </div>
+
+            </div>
+
+        </section>
+
+       
+        <section class="process" id="process">
+
+            <div class="process-heading">
+                <p class="process-label">НАШ ПОДХОД</p>
+                <h2>От идеи до воплощения</h2>
+            </div>
+
+            <div class="process-content">
+
+               
+                <div class="process-photo"></div>
+
+               
+                <div class="process-info">
+
+                    <p class="process-description">
+                        Каждое оформление начинается с вашей идеи.
+                        Мы создаём цветочные композиции,
+                        которые превращают особенные моменты
+                        в незабываемые воспоминания.
+                    </p>
+
+                    <div class="process-item">
+                        <span class="process-number">01</span>
+
+                        <div class="process-text">
+                            <h3>Обсуждение идеи</h3>
+                            <p>
+                                Узнаём ваши пожелания, стиль
+                                и настроение будущего мероприятия.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <span class="process-number">02</span>
+                        <div class="process-text">
+                            <h3>Создание концепции</h3>
+                            <p>
+                                Подбираем цветы, оттенки
+                                и детали декора.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="process-item">
+                        <span class="process-number">03</span>
+                        <div class="process-text">
+                            <h3>Воплощение</h3>
+                            <p>
+                                Создаём композиции и оформляем
+                                ваше мероприятие.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- Слайдер -->
+<div class="container">
+    <h2 class="slider-nav">Наши цветы:</h2>
+
+    <div class="slider">
+        <div class="slider-line">
+            <img class="last-item" src="загрузка (27).jpg" alt="Цветок 1">
+            <img class="last-item" src="загрузка (28).jpg" alt="Цветок 2">
+            <img class="last-item" src="MIDI flowers.jpg" alt="Цветок 3">
+            <img class="last-item" src="MIDI flowers (1).jpg" alt="Цветок 4">
+        </div>
+    </div>
+
+    <div class="slider-nav">
+        <button class="btn" id="prev">Назад</button>
+        <button class="btn" id="next">Вперёд</button>
+    </div>
+</div>
+
+    </main>
+
+
+    <!-- Нижняя панель -->
+    <footer class="footer" id="contacts">
+        <p>Цветы, которые сохраняют особенные моменты.</p>
+
+        <nav class="footer-menu">
+            <a href="#services">Букеты</a>
+            <a href="#portfolio">Коллекции</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#home">Наверх ↑</a>
+        </nav>
+    </footer>
+
+    <script src="жава.js"></script>
+
+</body>
+</html>
